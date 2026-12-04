@@ -1,0 +1,5 @@
+{{- with resources.Get "scss/main.scss" | toCSS | postCSS }}
+{{- with . | resources.Fingerprint }}
+<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
+{{- end }}
+{{- end }}

@@ -1,0 +1,6 @@
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = true
+[[redirects]]
+    from = '/en/**'
+    status = 404
+    to = '/en/404.html'

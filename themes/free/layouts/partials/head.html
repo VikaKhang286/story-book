@@ -1,0 +1,17 @@
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ block "title" . }}{{ .Title }}{{ end }}</title>
+    <meta name="description" content='{{ block "description" . }}{{ .Description }}{{ end }}'>
+    {{ partialCached "head/css.html" . }}
+    {{ partialCached "head/js.html" . }}
+    <script src="https://unpkg.com/web-vitals@4/dist/web-vitals.iife.js"></script>
+    <script>
+        webVitals.onCLS(console.log);
+        webVitals.onINP(console.log);
+        webVitals.onLCP(console.log);
+    </script>
+    {{ if .Param "math" }}
+    {{ partialCached "math.html" . }}
+    {{ end }}
+</head>

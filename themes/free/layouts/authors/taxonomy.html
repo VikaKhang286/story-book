@@ -1,0 +1,19 @@
+{{ define "main" }}
+<div>
+    <p class="text-red-500">Kind: {{ .Kind }}</p>
+    <div>
+        <h1>{{ .Title }}</h1>
+        <p>{{ .Description }}</p>
+        <div>{{ .Content }}</div>
+    </div>
+</div>
+<div>
+    {{ range .Data.Terms }}
+    <div>
+        <h2><a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a></h2>
+        <p>Affiliation: {{ .Page.Params.Affiliation }}</p>
+    </div>
+    {{ end }}
+</div>
+
+{{ end }}

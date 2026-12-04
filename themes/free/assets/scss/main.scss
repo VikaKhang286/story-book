@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+}
+
+@layer components {
+
+}
+
+.scroll-none::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  display: block;
+  margin: 8px;
+}
+
+h1, h2, h3, p {
+  line-height: 1.5;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+a {
+  color: #0000EE;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #551A8B;
+}
+
+ul {
+  padding-left: 40px;
+  list-style-type: disc;
+}
+
+li {
+  display: list-item;
+}
+
+fieldset {
+  display: block;
+  min-inline-size: min-content;
+  margin-inline: 2px;
+  border-width: 2px;
+  border-style: groove;
+  border-color: threedface;
+  border-image: initial;
+  padding-block: 0.35em 0.625em;
+  padding-inline: 0.75em;
+}

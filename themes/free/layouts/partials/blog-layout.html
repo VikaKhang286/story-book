@@ -1,0 +1,37 @@
+{{ $locale := site.Params.CodeDisplay }}
+<div>
+    <p class="text-red-500">Kind: {{ .Kind }}</p>
+    <div>
+        <h1>{{ .Title }}</h1>
+        <p>{{ .Description }}</p>
+        <div>{{ .Content }}</div>
+    </div>
+</div>
+{{ if .Params.haveAuthor }}
+{{ with .Params.haveAuthor }}
+<div>
+    <span>Author:</span>
+    <a href="/{{$locale}}/authors/{{ .slug }}">{{ .title }}</a>
+</div>
+{{ end }}
+{{ end }}
+{{ if .Params.haveManager }}
+{{ with .Params.haveManager }}
+<div>
+    <span>Manager:</span>
+    <a href="/{{$locale}}/managers/{{ .slug }}">{{ .title }}</a>
+</div>
+{{ end }}
+{{ end }}
+{{ if .Pages }}
+<nav>
+    <p>List:</p>
+    <ul>
+        {{ range .Pages }}
+        <li>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </li>
+        {{ end }}
+    </ul>
+</nav>
+{{ end }}

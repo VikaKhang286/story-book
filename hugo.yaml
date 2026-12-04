@@ -1,0 +1,97 @@
+baseURL: "https://kakan-stories/"
+languageCode: "en"
+title: "Kakan Stories"
+theme: "free"
+disableHugoGeneratorInject: true
+taxonomies:
+  author: authors
+  category: categories
+  manager: managers
+categories:
+  - d
+categories_weight: 44
+outputs:
+  home:
+    - HTML
+    - RSS
+    - Sitemap
+  section:
+    - HTML
+  taxonomy:
+    - HTML
+  term:
+    - HTML
+  page:
+    - HTML
+
+enableRobotsTXT: true
+
+ignoreLogs : ['error-remote-getjson']
+
+menus:
+  main:
+    - name: "Home"
+      pageRef: "/"
+      weight: 10
+    - name: "Posts"
+      pageRef: "/posts"
+      weight: 20
+    - name: "News"
+      pageRef: "/news"
+      weight: 30
+    - name: "About"
+      pageRef: "/about"
+      weight: 30
+    - name: "Categories"
+      pageRef: "/categories"
+      weight: 30
+params:
+  title: ""
+module:
+  hugoVersion:
+    min: "0.170.1"
+permalinks:
+  news: "/posts/news/:slug/"
+
+defaultContentLanguage: 'en'
+defaultContentLanguageInSubdir: true
+
+languages:
+  en:
+    contentDir: "content"
+    disabled: false
+    languageCode: "en"
+    languageDirection: "ltr"
+    languageName: "English"
+    weight: 2
+    disablePathToLower: true
+    params:
+      subtitle: "Reference, Tutorials, and Explanations"
+      codeDisplay: "en"
+      lang: "en"
+
+paginate: 12
+
+pagination:
+  disableAliases: true
+  pagerSize: 12
+  path: 'page'
+
+  markup:
+    goldmark:
+      renderer:
+        unsafe: true
+      extensions:
+        passthrough:
+          delimiters:
+            block:
+              - - '\['
+                - '\]'
+              - - $$
+                - $$
+            inline:
+              - - '\('
+                - '\)'
+          enable: true
+  params:
+    math: true
