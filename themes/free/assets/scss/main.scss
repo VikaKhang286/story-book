@@ -3,6 +3,32 @@
 @tailwind utilities;
 
 :root {
+  color-scheme: light;
+  --page-background: #ffffff;
+  --page-text: #111827;
+  --link-color: #0000ee;
+  --visited-link-color: #551a8b;
+  --border-color: #767676;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    color-scheme: dark;
+    --page-background: #111827;
+    --page-text: #e5e7eb;
+    --link-color: #93c5fd;
+    --visited-link-color: #c4b5fd;
+    --border-color: #9ca3af;
+  }
+}
+
+:root.dark {
+  color-scheme: dark;
+  --page-background: #111827;
+  --page-text: #e5e7eb;
+  --link-color: #93c5fd;
+  --visited-link-color: #c4b5fd;
+  --border-color: #9ca3af;
 }
 
 @layer components {
@@ -16,6 +42,24 @@
 body {
   display: block;
   margin: 8px;
+  background-color: var(--page-background);
+  color: var(--page-text);
+}
+
+#theme-toggle {
+  display: inline-flex;
+  width: 2.25rem;
+  height: 2.25rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid var(--border-color);
+  border-radius: 0.25rem;
+  background-color: var(--page-background);
+  color: var(--page-text);
+  cursor: pointer;
+  font-size: 1.25rem;
+  line-height: 1;
 }
 
 h1, h2, h3, p {
@@ -28,13 +72,13 @@ h1 {
 }
 
 a {
-  color: #0000EE;
+  color: var(--link-color);
   cursor: pointer;
   text-decoration: underline;
 }
 
 a:visited {
-  color: #551A8B;
+  color: var(--visited-link-color);
 }
 
 ul {
@@ -52,7 +96,7 @@ fieldset {
   margin-inline: 2px;
   border-width: 2px;
   border-style: groove;
-  border-color: threedface;
+  border-color: var(--border-color);
   border-image: initial;
   padding-block: 0.35em 0.625em;
   padding-inline: 0.75em;

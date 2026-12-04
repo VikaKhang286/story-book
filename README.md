@@ -43,7 +43,7 @@ The custom "free" theme uses:
 - Tailwind CSS with Typography and Forms plugins
 - PostCSS for processing
 - Custom SCSS components for buttons and tables
-- Dark mode support configured
+- Light/dark theme toggle, initialized from the system preference and saved for future visits
 
 ## Key Development Patterns
 
