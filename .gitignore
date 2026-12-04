@@ -1,0 +1,10 @@
+.DS_Store
+*/**/.DS_Store
+
+/resources
+/node_modules
+/public
+
+/**/*/node_modules
+/**/*/public
+/**/*/resources
