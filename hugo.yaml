@@ -77,21 +77,19 @@ pagination:
   pagerSize: 12
   path: 'page'
 
-  markup:
-    goldmark:
-      renderer:
-        unsafe: true
-      extensions:
-        passthrough:
-          delimiters:
-            block:
-              - - '\['
-                - '\]'
-              - - $$
-                - $$
-            inline:
-              - - '\('
-                - '\)'
-          enable: true
-  params:
-    math: true
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+    extensions:
+      passthrough:
+        delimiters:
+          block:
+            - - '\['
+              - '\]'
+            - - $$
+              - $$
+          inline:
+            - - '\('
+              - '\)'
+        enable: true

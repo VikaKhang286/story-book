@@ -2,8 +2,6 @@
 affiliation: Freelance
 title: Kakan Author
 description: Kakan Author is one split body of Vikkan Author
-params:
-  math: true
 ---
 This is author content. Author is creator.
 
