@@ -93,3 +93,5 @@ markup:
             - - '\('
               - '\)'
         enable: true
+params:
+  math: true
