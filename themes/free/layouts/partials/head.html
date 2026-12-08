@@ -11,7 +11,16 @@
         webVitals.onINP(console.log);
         webVitals.onLCP(console.log);
     </script>
-    {{ if .Param "math" }}
-    {{ partialCached "math.html" . }}
+    {{ $mathEngine := .Param "mathEngine" }}
+    {{ if $mathEngine }}
+        {{ if eq $mathEngine "mathjax" }}
+            {{ partialCached "mathjax.html" . }}
+        {{ else if eq $mathEngine "katex" }}
+            {{ partialCached "katex.html" . }}
+        {{ else }}
+            {{ errorf "unknown math engine %q on page %s; expected mathjax or katex" $mathEngine .Path }}
+        {{ end }}
+    {{ else if .Param "math" }}
+        {{ partialCached "mathjax.html" . }}
     {{ end }}
 </head>
