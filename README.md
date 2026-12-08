@@ -17,6 +17,8 @@ docker build -t hugo-site .
 docker run -p 1313:1313 hugo-site
 ```
 
+The Docker image pins Hugo v0.170.1 and uses Go 1.27.0 to build it. Local `yarn dev` and `yarn build` commands use the `hugo` executable on `PATH`, which must be version 0.170.1 or newer.
+
 ## Architecture Overview
 
 ### Configuration Structure
