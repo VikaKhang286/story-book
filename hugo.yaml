@@ -1,5 +1,5 @@
 baseURL: "https://kakan-stories/"
-languageCode: "en"
+locale: "en"
 title: "Kakan Stories"
 theme: "free"
 disableHugoGeneratorInject: true
@@ -60,9 +60,9 @@ languages:
   en:
     contentDir: "content"
     disabled: false
-    languageCode: "en"
-    languageDirection: "ltr"
-    languageName: "English"
+    locale: "en"
+    direction: "ltr"
+    label: "English"
     weight: 2
     disablePathToLower: true
     params:
